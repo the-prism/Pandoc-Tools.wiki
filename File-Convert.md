@@ -7,8 +7,8 @@ Since it's a java command line application it must be invoked from a terminal. E
 ## Arguments
 There are 3 argument commands that can be provided when invoking the application to speed up the process.
 
-`-i` will set the input file extension.
-`-o` will set the output folder.
+`-i` will set the input file extension.\
+`-o` will set the output folder.\
 `-f` will set the output format.
 
 Providing all these arguments will allow the application to run without asking for user input.
@@ -24,7 +24,7 @@ Here is an example of the xml settings file.
   <OutputFormat>.md</OutputFormat>
   <InputFolder>
     <string>Input A</string>
-    <string>Input</string>
+    <string>Input B</string>
     <string>Input C</string>
   </InputFolder>
   <UseOutputFolder>true</UseOutputFolder>
